@@ -8,6 +8,17 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Mac%20%7C%20Linux-purple?style=flat-square)
 
 ---
+📸 Preview 🖼️ Interface
+
+<img width="352" height="281" alt="Capture" src="https://github.com/user-attachments/assets/87a4806d-d5c9-44de-a8db-c873eb42d668" />
+
+🎥 Demo (How it works)
+
+![Animation2](https://github.com/user-attachments/assets/844483cc-9875-4c74-bd55-9262c169106b)
+
+
+
+
 
 ## ✨ Features
 
